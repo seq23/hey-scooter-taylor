@@ -1,7 +1,7 @@
 // Basic enhancements: theme toggle w/ persistence, form UX, and one-place "Last updated" control.
 
 (() => {
-  const LAST_UPDATED = "February 2026"; // <-- Update this in ONE place.
+  const LAST_UPDATED = "June 2026"; // <-- Update this in ONE place.
 
   // Apply "Last updated" text
   const updatedEl = document.querySelector("[data-last-updated]");
@@ -77,7 +77,7 @@
       form.reset();
       setStatus("Sent. You’ll hear back soon.");
     } catch (err) {
-      setStatus(err?.message || "Failed to send. You can also email sequoia@westpeek.ventures.");
+      setStatus(err?.message || "Failed to send. You can also email scooter@westpeek.ventures.");
     } finally {
       submitBtn.disabled = false;
       submitBtn.textContent = "Send message";

@@ -3,15 +3,22 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Scooter Taylor — founder of West Peek, building community, production, and venture." />
+  <meta name="description" content="Scooter Taylor — founder of West Peek, building community, production, venture, and the Good People Should Meet Good People podcast." />
   <title>Scooter Taylor</title>
+  <link rel="canonical" href="https://scootertaylor.com/" />
 
   <!-- Open Graph / Twitter -->
   <meta property="og:title" content="Scooter Taylor" />
-  <meta property="og:description" content="Founder of West Peek. Building community, production, and venture." />
+  <meta property="og:description" content="Founder of West Peek. Building community, production, venture, and Good People Should Meet Good People." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="/assets/scooter.jpg" />
+  <meta property="og:url" content="https://scootertaylor.com/" />
+  <meta property="og:site_name" content="Scooter Taylor" />
+  <meta property="og:image" content="https://scootertaylor.com/assets/scooter.jpg" />
+  <meta property="og:image:alt" content="Portrait of Scooter Taylor" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Scooter Taylor" />
+  <meta name="twitter:description" content="Founder of West Peek. Building community, production, venture, and Good People Should Meet Good People." />
+  <meta name="twitter:image" content="https://scootertaylor.com/assets/scooter.jpg" />
 
   <!-- Basic favicon (emoji) -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
@@ -22,15 +29,156 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Scooter Taylor",
-    "url": "https://heyscootertaylor.com",
-    "sameAs": [
-        "https://www.linkedin.com/in/scootertaylor/",
-        "https://x.com/ScooterTaylor",
-        "https://www.instagram.com/scootertaylor",
-        "https://www.facebook.com/ScoooterTaylor/"
-      ]
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://scootertaylor.com/#webpage",
+        "url": "https://scootertaylor.com/",
+        "name": "Scooter Taylor",
+        "description": "Scooter Taylor — founder of West Peek, building community, production, venture, and the Good People Should Meet Good People podcast.",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://scootertaylor.com/assets/scooter.jpg"
+        },
+        "mainEntity": {
+          "@id": "https://scootertaylor.com/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://scootertaylor.com/#person",
+        "name": "Scooter Taylor",
+        "url": "https://scootertaylor.com/",
+        "image": "https://scootertaylor.com/assets/scooter.jpg",
+        "mainEntityOfPage": {
+          "@id": "https://scootertaylor.com/#webpage"
+        },
+        "jobTitle": [
+          "Founder",
+          "General Partner"
+        ],
+        "description": "Founder, operator, and community builder based in Brooklyn. Founder of West Peek, CEO of West Peek Productions, General Partner at West Peek Ventures, and cofounder of QuarantineCon.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Brooklyn",
+          "addressRegion": "NY",
+          "addressCountry": "US"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Morehouse College",
+          "url": "https://www.morehouse.edu"
+        },
+        "worksFor": [
+          {
+            "@id": "https://joinwestpeek.com/#organization"
+          },
+          {
+            "@id": "https://westpeekproductions.com/#organization"
+          },
+          {
+            "@id": "https://westpeek.ventures/#organization"
+          }
+        ],
+        "knowsAbout": [
+          "Community building",
+          "Virtual event production",
+          "Hybrid event production",
+          "Audience growth",
+          "Early-stage venture capital",
+          "Founder networks",
+          "Brand storytelling"
+        ],
+        "sameAs": [
+          "https://heyscootertaylor.com/",
+          "https://www.linkedin.com/in/scootertaylor/",
+          "https://x.com/ScooterTaylor",
+          "https://www.instagram.com/scootertaylor/",
+          "https://www.facebook.com/ScoooterTaylor/",
+          "https://medium.com/@ScooterTaylor",
+          "https://generalassemb.ly/instructors/scooter-taylor/13234"
+        ],
+        "subjectOf": [
+          {
+            "@id": "https://www.sohohouse.com/en-us/house-notes/issue-4/make-it-work-scooter-taylor-quarantinecon#article"
+          },
+          {
+            "@id": "https://www.mogulmillennial.com/scooter-taylor-quarantinecon/#article"
+          },
+          {
+            "@id": "https://gowiththeflo.transistor.fm/s4/16#episode"
+          }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://joinwestpeek.com/#organization",
+        "name": "West Peek",
+        "url": "https://joinwestpeek.com",
+        "founder": {
+          "@id": "https://scootertaylor.com/#person"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://westpeekproductions.com/#organization",
+        "name": "West Peek Productions",
+        "url": "https://westpeekproductions.com",
+        "founder": {
+          "@id": "https://scootertaylor.com/#person"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://westpeek.ventures/#organization",
+        "name": "West Peek Ventures",
+        "url": "https://westpeek.ventures",
+        "founder": {
+          "@id": "https://scootertaylor.com/#person"
+        }
+      },
+      {
+        "@type": "CreativeWorkSeries",
+        "@id": "https://www.youtube.com/playlist?list=PLTccIqf7KQ4eLE0rJ74ia5VPmwyAnzDck#series",
+        "name": "Good People Should Meet Good People",
+        "url": "https://www.youtube.com/playlist?list=PLTccIqf7KQ4eLE0rJ74ia5VPmwyAnzDck",
+        "publisher": {
+          "@id": "https://joinwestpeek.com/#organization"
+        }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.sohohouse.com/en-us/house-notes/issue-4/make-it-work-scooter-taylor-quarantinecon#article",
+        "headline": "Make It Work: entrepreneur Scooter Taylor on inspiring future innovators",
+        "url": "https://www.sohohouse.com/en-us/house-notes/issue-4/make-it-work-scooter-taylor-quarantinecon",
+        "datePublished": "2020-06-23",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Soho House"
+        }
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.mogulmillennial.com/scooter-taylor-quarantinecon/#article",
+        "headline": "Scooter Taylor on how he built QuarantineCon",
+        "url": "https://www.mogulmillennial.com/scooter-taylor-quarantinecon/",
+        "datePublished": "2022-01-31",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Mogul Millennial"
+        }
+      },
+      {
+        "@type": "PodcastEpisode",
+        "@id": "https://gowiththeflo.transistor.fm/s4/16#episode",
+        "name": "Entrepreneur w/ Scooter Taylor",
+        "url": "https://gowiththeflo.transistor.fm/s4/16",
+        "partOfSeries": {
+          "@type": "PodcastSeries",
+          "name": "Go With the Flo"
+        }
+      }
+    ]
   }
   </script>
 </head>
@@ -70,7 +218,7 @@
       <div class="hero-copy">
         <h1>Scooter Taylor</h1>
         <p class="lede">
-          Founder of West Peek — building community, production, and venture.
+          Founder of West Peek — building community, production, venture, and media.
         </p>
 
         <div class="social" aria-label="Social links">
@@ -85,6 +233,10 @@
           <a class="icon-link" href="https://www.instagram.com/scootertaylor" target="_blank" rel="noopener noreferrer">
             <span class="icon" aria-hidden="true">IG</span>
             <span class="sr-only">Instagram</span>
+          </a>
+          <a class="icon-link" href="https://www.youtube.com/playlist?list=PLTccIqf7KQ4eLE0rJ74ia5VPmwyAnzDck" target="_blank" rel="noopener noreferrer">
+            <span class="icon" aria-hidden="true">YT</span>
+            <span class="sr-only">Good People Should Meet Good People on YouTube</span>
           </a>
           <a class="icon-link" href="mailto:scooter@westpeek.ventures">
             <span class="icon" aria-hidden="true">✉</span>
@@ -106,7 +258,7 @@
         <p>He is the founder of West Peek, a platform he launched in 2020 at the height of the pandemic to bring people together through culture, events, and shared momentum. What began as a community has since grown into a multi-brand umbrella spanning community, production, and venture—built to help people connect, create, and move ideas forward.</p>
         <p>Earlier in his career, Scooter worked across startups, digital strategy, and marketing, including roles at high-growth tech companies and as a co-founder of culture-forward initiatives. He was an early builder in the virtual events era, helping produce hundreds of virtual and hybrid experiences when connection mattered most.</p>
         <p>Scooter is a graduate of Morehouse College, where he studied Marketing. His work consistently sits at the intersection of creativity, entrepreneurship, and community impact—including charitable efforts that helped expand access to clean drinking water in Sub-Saharan Africa.</p>
-        <p>Today, Scooter is focused on growing the West Peek ecosystem across community, production, and venture—while supporting founders and building durable platforms that compound over time.</p>
+        <p>Today, Scooter is focused on growing the West Peek ecosystem across community, production, venture, and media—including <em>Good People Should Meet Good People</em>, a West Peek podcast currently published on YouTube.</p>
       </div>
     </section>
 
@@ -116,13 +268,13 @@
           <h2>What I’m up to now</h2>
           <p class="updated" data-updated-line>
             <span class="dot" aria-hidden="true"></span>
-            <span>Last updated: <strong data-last-updated>February 2026</strong></span>
+            <span>Last updated: <strong data-last-updated>June 2026</strong></span>
           </p>
         </div>
 
         <ul class="bullets">
-          <li>Building West Peek (<a href="https://joinwestpeek.com" target="_blank" rel="noopener noreferrer">community</a> + <a href="https://westpeekproductions.com" target="_blank" rel="noopener noreferrer">productions</a>)</li>
-          <li>Preparing West Peek Ventures (fund launch coming soon)</li>
+          <li>Building West Peek across <a href="https://joinwestpeek.com" target="_blank" rel="noopener noreferrer">community</a>, <a href="https://westpeekproductions.com" target="_blank" rel="noopener noreferrer">productions</a>, and <a href="https://westpeek.ventures" target="_blank" rel="noopener noreferrer">ventures</a></li>
+          <li>Publishing <a href="https://www.youtube.com/playlist?list=PLTccIqf7KQ4eLE0rJ74ia5VPmwyAnzDck" target="_blank" rel="noopener noreferrer"><em>Good People Should Meet Good People</em></a></li>
           <li>Investing in community-first ideas and founders</li>
         </ul>
       </div>
@@ -130,12 +282,19 @@
 
     <section id="web" class="card">
       <div class="card-inner">
-        <h2>Find me on the web</h2>
-        <p class="muted">A few places you can find my work and interviews.</p>
+        <h2>Find Scooter around the web</h2>
+        <p class="muted">Current projects, social profiles, selected features, and interviews.</p>
         <ul class="link-list">
-          <li><a href="https://generalassemb.ly/instructors/scooter-taylor/13234" target="_blank" rel="noopener noreferrer">General Assembly (Instructor Profile)</a></li>
-          <li><a href="https://gowiththeflo.transistor.fm/s4/16" target="_blank" rel="noopener noreferrer">Podcast: Go With The Flo — Episode</a></li>
+          <li><a href="https://joinwestpeek.com" target="_blank" rel="noopener noreferrer">West Peek — community</a></li>
+          <li><a href="https://westpeek.ventures" target="_blank" rel="noopener noreferrer">West Peek Ventures</a></li>
+          <li><a href="https://westpeekproductions.com" target="_blank" rel="noopener noreferrer">West Peek Productions</a></li>
+          <li><a href="https://www.youtube.com/playlist?list=PLTccIqf7KQ4eLE0rJ74ia5VPmwyAnzDck" target="_blank" rel="noopener noreferrer">Good People Should Meet Good People — YouTube playlist</a></li>
+          <li><a href="https://www.linkedin.com/in/scootertaylor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/scootertaylor" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://generalassemb.ly/instructors/scooter-taylor/13234" target="_blank" rel="noopener noreferrer">General Assembly — Instructor Profile</a></li>
+          <li><a href="https://gowiththeflo.transistor.fm/s4/16" target="_blank" rel="noopener noreferrer">Go With The Flo — Entrepreneur w/ Scooter Taylor</a></li>
           <li><a href="https://www.sohohouse.com/en-us/house-notes/issue-4/make-it-work-scooter-taylor-quarantinecon" target="_blank" rel="noopener noreferrer">Soho House — QuarantineCon feature</a></li>
+          <li><a href="https://www.mogulmillennial.com/scooter-taylor-quarantinecon/" target="_blank" rel="noopener noreferrer">Mogul Millennial — QuarantineCon feature</a></li>
           <li><a href="https://www.crunchbase.com/person/scooter-taylor" target="_blank" rel="noopener noreferrer">Crunchbase</a></li>
         </ul>
       </div>
