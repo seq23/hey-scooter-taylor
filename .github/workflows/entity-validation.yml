@@ -47,7 +47,9 @@ jobs:
           member = org.get('member')
           refs = member if isinstance(member, list) else [member]
           assert any(r.get('@id') == person['@id'] for r in refs if isinstance(r, dict))
-          assert any(n.get('@type') == 'CollegeOrUniversity' and n.get('name') == 'Morehouse College' for n in graph if isinstance(n, dict))
+          alumni = person.get('alumniOf')
+          alumni_refs = alumni if isinstance(alumni, list) else [alumni]
+          assert any(a.get('@type') == 'CollegeOrUniversity' and a.get('name') == 'Morehouse College' for a in alumni_refs if isinstance(a, dict))
           assert any(n.get('@type') == 'ProfilePage' and 'generalassemb.ly' in n.get('url','') for n in graph if isinstance(n, dict))
           print('Entity graph validation PASS')
           PY
