@@ -38,6 +38,9 @@ jobs:
           assert person['name'] == 'Scooter Taylor'
           assert webpage['mainEntity']['@id'] == person['@id']
           assert person['mainEntityOfPage']['@id'] == webpage['@id']
+          assert 'General Partner' in person.get('jobTitle', [])
+          assert 'West Peek Ventures' in person.get('description', '')
+          assert len(person.get('description', '')) >= 250
           same_as = set(person.get('sameAs', []))
           assert 'https://heyscootertaylor.com/' not in same_as
           assert 'https://generalassemb.ly/instructors/scooter-taylor/13234' not in same_as
@@ -50,6 +53,20 @@ jobs:
           alumni = person.get('alumniOf')
           alumni_refs = alumni if isinstance(alumni, list) else [alumni]
           assert any(a.get('@type') == 'CollegeOrUniversity' and a.get('name') == 'Morehouse College' for a in alumni_refs if isinstance(a, dict))
-          assert any(n.get('@type') == 'ProfilePage' and 'generalassemb.ly' in n.get('url','') for n in graph if isinstance(n, dict))
+          knows = set(person.get('knowsAbout', []))
+          for required in ['Venture capital','Community building','Entrepreneurship','Early-stage startups','Founder networks','Events and experiences','Audience development','Technology']:
+              assert required in knows, f'Missing knowsAbout: {required}'
+          subject_refs = {r.get('@id') for r in person.get('subjectOf', []) if isinstance(r, dict)}
+          for required in [
+              'https://generalassemb.ly/instructors/scooter-taylor/13234#profile',
+              'https://www.sohohouse.com/en-us/house-notes/issue-4/make-it-work-scooter-taylor-quarantinecon#article',
+              'https://www.mogulmillennial.com/scooter-taylor-quarantinecon/#article',
+              'https://gowiththeflo.transistor.fm/s4/16#episode'
+          ]:
+              assert required in subject_refs, f'Missing subjectOf: {required}'
+              assert required in by_id, f'Missing evidence node: {required}'
+          machine_text = json.dumps(data)
+          forbidden = ['Fund I launched','Fund I actively investing','fund closed']
+          assert not any(term in machine_text for term in forbidden)
           print('Entity graph validation PASS')
           PY
