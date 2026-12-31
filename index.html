@@ -3,22 +3,23 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="description" content="Scooter Taylor — founder of West Peek, building community, production, venture, and the Good People Should Meet Good People podcast." />
-  <title>Scooter Taylor</title>
+  <meta name="description" content="Scooter Taylor — founder of West Peek, General Partner at West Peek Ventures, community builder and host of Good People Should Meet Good People." />
+  <title>Scooter Taylor | West Peek Founder & General Partner</title>
   <link rel="canonical" href="https://scootertaylor.com/" />
 
   <!-- Open Graph / Twitter -->
-  <meta property="og:title" content="Scooter Taylor" />
+  <meta property="og:title" content="Scooter Taylor | West Peek Founder & General Partner" />
   <meta property="og:description" content="Founder of West Peek. Building community, production, venture, and Good People Should Meet Good People." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://scootertaylor.com/" />
   <meta property="og:site_name" content="Scooter Taylor" />
   <meta property="og:image" content="https://scootertaylor.com/assets/scooter.jpg" />
-  <meta property="og:image:alt" content="Portrait of Scooter Taylor" />
+  <meta property="og:image:alt" content="Scooter Taylor, founder of West Peek and General Partner at West Peek Ventures" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Scooter Taylor" />
+  <meta name="twitter:title" content="Scooter Taylor | West Peek Founder & General Partner" />
   <meta name="twitter:description" content="Founder of West Peek. Building community, production, venture, and Good People Should Meet Good People." />
   <meta name="twitter:image" content="https://scootertaylor.com/assets/scooter.jpg" />
+  <meta name="twitter:image:alt" content="Scooter Taylor, founder of West Peek and General Partner at West Peek Ventures" />
 
   <!-- Basic favicon (emoji) -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
@@ -31,14 +32,13 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebPage",
+        "@type": "ProfilePage",
         "@id": "https://scootertaylor.com/#webpage",
         "url": "https://scootertaylor.com/",
-        "name": "Scooter Taylor",
-        "description": "Scooter Taylor — founder of West Peek, building community, production, venture, and the Good People Should Meet Good People podcast.",
+        "name": "Scooter Taylor | West Peek Founder & General Partner",
+        "description": "Scooter Taylor — founder of West Peek, General Partner at West Peek Ventures, community builder and host of Good People Should Meet Good People.",
         "primaryImageOfPage": {
-          "@type": "ImageObject",
-          "url": "https://scootertaylor.com/assets/scooter.jpg"
+          "@id": "https://scootertaylor.com/#headshot"
         },
         "mainEntity": {
           "@id": "https://scootertaylor.com/#person"
@@ -49,7 +49,9 @@
         "@id": "https://scootertaylor.com/#person",
         "name": "Scooter Taylor",
         "url": "https://scootertaylor.com/",
-        "image": "https://scootertaylor.com/assets/scooter.jpg",
+        "image": {
+          "@id": "https://scootertaylor.com/#headshot"
+        },
         "mainEntityOfPage": {
           "@id": "https://scootertaylor.com/#webpage"
         },
@@ -70,9 +72,15 @@
           "url": "https://www.morehouse.edu"
         },
         "worksFor": [
-          { "@id": "https://joinwestpeek.com/#organization" },
-          { "@id": "https://westpeekproductions.com/#organization" },
-          { "@id": "https://westpeek.ventures/#organization" }
+          {
+            "@id": "https://joinwestpeek.com/#organization"
+          },
+          {
+            "@id": "https://westpeekproductions.com/#organization"
+          },
+          {
+            "@id": "https://westpeek.ventures/#organization"
+          }
         ],
         "knowsAbout": [
           "Venture capital",
@@ -93,10 +101,18 @@
           "https://www.crunchbase.com/person/scooter-taylor"
         ],
         "subjectOf": [
-          { "@id": "https://generalassemb.ly/instructors/scooter-taylor/13234#profile" },
-          { "@id": "https://www.sohohouse.com/en-us/house-notes/issue-4/make-it-work-scooter-taylor-quarantinecon#article" },
-          { "@id": "https://www.mogulmillennial.com/scooter-taylor-quarantinecon/#article" },
-          { "@id": "https://gowiththeflo.transistor.fm/s4/16#episode" }
+          {
+            "@id": "https://generalassemb.ly/instructors/scooter-taylor/13234#profile"
+          },
+          {
+            "@id": "https://www.sohohouse.com/en-us/house-notes/issue-4/make-it-work-scooter-taylor-quarantinecon#article"
+          },
+          {
+            "@id": "https://www.mogulmillennial.com/scooter-taylor-quarantinecon/#article"
+          },
+          {
+            "@id": "https://gowiththeflo.transistor.fm/s4/16#episode"
+          }
         ]
       },
       {
@@ -104,27 +120,35 @@
         "@id": "https://joinwestpeek.com/#organization",
         "name": "West Peek",
         "url": "https://joinwestpeek.com/",
-        "founder": { "@id": "https://scootertaylor.com/#person" }
+        "founder": {
+          "@id": "https://scootertaylor.com/#person"
+        }
       },
       {
         "@type": "Organization",
         "@id": "https://westpeekproductions.com/#organization",
         "name": "West Peek Productions",
         "url": "https://westpeekproductions.com/",
-        "founder": { "@id": "https://scootertaylor.com/#person" }
+        "founder": {
+          "@id": "https://scootertaylor.com/#person"
+        }
       },
       {
         "@type": "Organization",
         "@id": "https://westpeek.ventures/#organization",
         "name": "West Peek Ventures",
         "url": "https://westpeek.ventures/",
-        "member": { "@id": "https://scootertaylor.com/#person" }
+        "member": {
+          "@id": "https://scootertaylor.com/#person"
+        }
       },
       {
         "@type": "ProfilePage",
         "@id": "https://generalassemb.ly/instructors/scooter-taylor/13234#profile",
         "url": "https://generalassemb.ly/instructors/scooter-taylor/13234",
-        "mainEntity": { "@id": "https://scootertaylor.com/#person" },
+        "mainEntity": {
+          "@id": "https://scootertaylor.com/#person"
+        },
         "publisher": {
           "@type": "Organization",
           "name": "General Assembly"
@@ -135,7 +159,9 @@
         "@id": "https://www.youtube.com/playlist?list=PLTccIqf7KQ4eLE0rJ74ia5VPmwyAnzDck#series",
         "name": "Good People Should Meet Good People",
         "url": "https://www.youtube.com/playlist?list=PLTccIqf7KQ4eLE0rJ74ia5VPmwyAnzDck",
-        "publisher": { "@id": "https://joinwestpeek.com/#organization" }
+        "publisher": {
+          "@id": "https://joinwestpeek.com/#organization"
+        }
       },
       {
         "@type": "Article",
@@ -168,6 +194,18 @@
           "@type": "PodcastSeries",
           "name": "Go With the Flo"
         }
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://scootertaylor.com/#headshot",
+        "url": "https://scootertaylor.com/assets/scooter.jpg",
+        "contentUrl": "https://scootertaylor.com/assets/scooter.jpg",
+        "name": "Scooter Taylor — official portrait",
+        "caption": "Scooter Taylor, founder of West Peek and General Partner at West Peek Ventures",
+        "representativeOfPage": true,
+        "about": {
+          "@id": "https://scootertaylor.com/#person"
+        }
       }
     ]
   }
@@ -199,7 +237,7 @@
       <div class="hero-media">
         <img
           src="/assets/scooter.jpg"
-          alt="Portrait of Scooter Taylor"
+          alt="Scooter Taylor, founder of West Peek and General Partner at West Peek Ventures"
           loading="eager"
           decoding="async"
           class="portrait"
@@ -245,7 +283,7 @@
     <section id="about" class="card">
       <div class="card-inner">
         <h2>Bio</h2>
-        <p>Scooter Taylor is a founder, operator, and community builder based in Brooklyn.</p>
+        <p>Scooter Taylor is a founder, operator, and community builder based in Brooklyn, and a General Partner at <a href="https://westpeek.ventures/">West Peek Ventures</a>.</p>
         <p>He is the founder of West Peek, a platform he launched in 2020 at the height of the pandemic to bring people together through culture, events, and shared momentum. What began as a community has since grown into a multi-brand umbrella spanning community, production, and venture—built to help people connect, create, and move ideas forward.</p>
         <p>Earlier in his career, Scooter worked across startups, digital strategy, and marketing, including roles at high-growth tech companies and as a co-founder of culture-forward initiatives. He was an early builder in the virtual events era, helping produce hundreds of virtual and hybrid experiences when connection mattered most.</p>
         <p>Scooter is a graduate of Morehouse College, where he studied Marketing. His work consistently sits at the intersection of creativity, entrepreneurship, and community impact—including charitable efforts that helped expand access to clean drinking water in Sub-Saharan Africa.</p>
